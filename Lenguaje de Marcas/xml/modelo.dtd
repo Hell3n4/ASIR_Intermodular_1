@@ -1,0 +1,31 @@
+<!ELEMENT ocean_safe (zonas, personal)>
+
+<!ELEMENT zonas (zona+)>
+<!ELEMENT zona (nombre_zona, dispositivos)>
+<!ATTLIST zona id_zona ID #REQUIRED>
+
+<!ELEMENT nombre_zona (#PCDATA)>
+<!ELEMENT dispositivos (sensor+)>
+
+<!ELEMENT sensor (modelo, ultima_revision, alertas?)>
+<!ATTLIST sensor 
+          id_dispositivo ID #REQUIRED
+          tipo (boya_marina | estacion_aire | sensor_ruido) #REQUIRED
+          estado (activo | mantenimiento | alerta) "activo"
+          responsable IDREF #REQUIRED>
+
+<!ELEMENT modelo (#PCDATA)>
+<!ELEMENT ultima_revision (#PCDATA)>
+
+<!ELEMENT alertas (alerta+)>
+<!ELEMENT alerta (#PCDATA)>
+<!ATTLIST alerta 
+          nivel (informativo | critico) #REQUIRED>
+
+<!ELEMENT personal (tecnico+)>
+<!ELEMENT tecnico (nombre, especialidad)>
+<!ATTLIST tecnico 
+          id_emp ID #REQUIRED>
+
+<!ELEMENT nombre (#PCDATA)>
+<!ELEMENT especialidad (#PCDATA)>

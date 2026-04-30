@@ -1,0 +1,21 @@
+{
+  "empresa": "OceanSafe Canary Solutions",
+  "ubicacion": "Puerto de la Cruz",
+  "dispositivos": [
+    {
+      "id_dispositivo": "SN-001",
+      "modelo": "Boya Playa Jardín",
+      "tipo": "boya_marina",
+      "estado": "activo",
+      "responsable": "TEC-01"
+    },
+    {
+      "id_dispositivo": "SN-002",
+      "modelo": "Boya Alerta Firmware",
+      "tipo": "boya_marina",
+      "estado": "alerta",
+      "alerta_critica": "Intento de acceso no autorizado",
+      "responsable": "TEC-01"
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="transform.xsl"?>
+<!DOCTYPE ocean_safe SYSTEM "modelo.dtd">
+
+<ocean_safe>
+    <zonas>
+        <zona id_zona="Z-PLAYA">
+            <nombre_zona>Litoral Playa Jardín</nombre_zona>
+            <dispositivos>
+                <sensor id_dispositivo="SN-001" tipo="boya_marina" estado="activo" responsable="TEC-01">
+                    <modelo>AquaGuard v2.0</modelo>
+                    <ultima_revision>2026-03-01</ultima_revision>
+                </sensor>
+                <sensor id_dispositivo="SN-002" tipo="boya_marina" estado="alerta" responsable="TEC-01">
+                    <modelo>AquaGuard v2.0</modelo>
+                    <ultima_revision>2026-03-10</ultima_revision>
+                    <alertas>
+                        <alerta nivel="critico">Intento de acceso no autorizado detectado en firmware</alerta>
+                    </alertas>
+                </sensor>
+            </dispositivos>
+        </zona>
+
+        <zona id_zona="Z-MUELLE">
+            <nombre_zona>Puerto Pesquero</nombre_zona>
+            <dispositivos>
+                <sensor id_dispositivo="SN-003" tipo="estacion_aire" estado="mantenimiento" responsable="TEC-02">
+                    <modelo>AirSafe Sentinel</modelo>
+                    <ultima_revision>2026-02-15</ultima_revision>
+                </sensor>
+            </dispositivos>
+        </zona>
+    </zonas>
+
+    <personal>
+        <tecnico id_emp="TEC-01">
+            <nombre>Gara González</nombre>
+            <especialidad>Ciberseguridad Marítima</especialidad>
+        </tecnico>
+        <tecnico id_emp="TEC-02">
+            <nombre>Jonay Ruiz</nombre>
+            <especialidad>Hardware Ambiental</especialidad>
+        </tecnico>
+    </personal>
+</ocean_safe>

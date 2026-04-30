@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE ocean_safe SYSTEM "modelo.dtd">
+<ocean_safe>
+    <zonas>
+        <zona id_zona="Z-ERROR">
+            <nombre_zona>Zona de Prueba de Fallos</nombre_zona>
+            <dispositivos>
+                <sensor id_dispositivo="ERR-01" tipo="hacker_device" estado="activo" responsable="TEC-01">
+                    <modelo>Unknown</modelo>
+                    <ultima_revision>2026-01-01</ultima_revision>
+                </sensor>
+            </dispositivos>
+        </zona>
+    </zonas>
+    <personal>
+        <tecnico id_emp="TEC-01">
+            <nombre>Admin</nombre>
+            <specialidad>Seguridad</specialidad>
+        </tecnico>
+    </personal>
+</ocean_safe>

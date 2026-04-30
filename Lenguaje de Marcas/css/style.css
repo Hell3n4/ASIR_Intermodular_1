@@ -1,0 +1,81 @@
+/* VARIABLES DE COLOR */
+:root {
+    --primary-blue: #0a2647;
+    --ocean-cyan: #20c997;
+    --bg-light: #f8fafc;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: var(--bg-light);
+    color: #334155;
+}
+
+
+/* HERO SECTION CON IMAGEN */
+
+.hero-section {
+    height: 200px;
+    background: linear-gradient(rgba(10, 38, 71, 0.8), rgba(10, 38, 71, 0.8)), 
+                url('../img/puerto-de-la-cruz-3.jpg');
+    background-size: cover;
+    background-position: center;
+    margin-bottom: 20px;
+
+}
+/* ACTIVAR CSS GRID (Estilo Olga-Approved) */
+
+/*Definimos que el contenedor 'grid' use el sistema de 12 columnas. Comportamiento por defecto (Móvil) */
+.grid {
+    display: grid;
+    grid-template-columns: repeat(12, 1fr);
+    gap: 1.5rem; /* Espaciado entre tarjetas */
+}
+.g-col-12 {
+    grid-column: span 12;
+}
+/* Ajustes para Escritorio (Tablet/PC) */
+@media (min-width: 768px) {
+    .g-col-md-3 {
+        grid-column: span 3;
+    }
+}
+.section-title {
+    border-left: 5px solid var(--ocean-cyan);
+    padding-left: 15px;
+    font-weight: 700;
+    color: var(--primary-blue);
+}
+
+/* EFECTOS DE TABLA Y ESTADOS */
+.status-dot {
+    height: 10px;
+    width: 10px;
+    border-radius: 50%;
+    display: inline-block;
+    margin-right: 5px;
+}
+
+.card {
+    border-radius: 12px;
+    overflow: hidden;
+    transition: transform 0.2s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.navbar-brand span {
+    letter-spacing: 2px;
+}
+
+/* DISEÑO RESPONSIVE */
+@media (max-width: 768px) {
+    .hero-section {
+        height: 250px;
+    }
+    .display-2 {
+        font-size: 2.5rem;
+    }
+}
